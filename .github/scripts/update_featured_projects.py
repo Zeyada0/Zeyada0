@@ -60,6 +60,11 @@ PROJECTS = {
         "Sales overview and product analysis",
         "Power BI, DAX",
     ),
+    "venus-electric-sales-dashboard": (
+        "Venus Electric Sales Dashboard",
+        "Sales, profit, inventory and cash flow across 5 report pages",
+        "Power BI, HTML/CSS",
+    ),
 }
 
 TOOL_NAMES = {
