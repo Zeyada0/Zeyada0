@@ -78,6 +78,7 @@
   <tr><td><a href="https://github.com/Zeyada0/service-insight-suite"><strong>Service Insight Suite</strong></a></td><td>Revenue, hours, clients, departments and efficiency</td><td>Power BI, DAX</td></tr>
   <tr><td><a href="https://github.com/Zeyada0/baladna-supply-chain-dashboard"><strong>Baladna Supply Chain Dashboard</strong></a></td><td>Weekly production vs distribution across regions and categories</td><td>Power BI, Power Query</td></tr>
   <tr><td><a href="https://github.com/Zeyada0/adidas-sales-dashboard"><strong>Adidas Sales Dashboard</strong></a></td><td>Sales overview and product analysis</td><td>Power BI, DAX</td></tr>
+  <tr><td><a href="https://github.com/Zeyada0/venus-electric-sales-dashboard"><strong>Venus Electric Sales Dashboard</strong></a></td><td>Sales, profit, inventory and cash flow across 5 report pages</td><td>Power BI, HTML/CSS</td></tr>
   <!-- FEATURED-PROJECTS:END -->
 </table>
 
