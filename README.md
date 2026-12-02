@@ -62,9 +62,9 @@
 
 <h2 id="spotlight">Spotlight</h2>
 
-<p align="center"><a href="https://zeyada0.github.io/portfolio/#projects"><img src="https://cdn.jsdelivr.net/gh/Zeyada0/Zeyada0@main/assets/1-spotlight-v6.svg" alt="Project spotlight rotating through Service Insight Suite, Hyper Market, Salla Call Center, Adidas, Baladna and Venus Electric dashboards with their key numbers" width="100%"></a></p>
+<p align="center"><a href="https://zeyada0.github.io/portfolio/#projects"><img src="https://cdn.jsdelivr.net/gh/Zeyada0/Zeyada0@main/assets/1-spotlight-v7.svg" alt="Project spotlight rotating through Dream 2000 Sales Dashboard, Service Insight Suite, Hyper Market, Salla Call Center, Adidas, Baladna and Venus Electric dashboards with their key numbers" width="100%"></a></p>
 
-<p align="center"><a href="https://zeyada0.github.io/portfolio/#venus"><img src="https://cdn.jsdelivr.net/gh/Zeyada0/Zeyada0@main/assets/thumb-venus.svg" alt="Venus Electric" width="32%"></a> <a href="https://zeyada0.github.io/portfolio/#hypermarket"><img src="https://cdn.jsdelivr.net/gh/Zeyada0/Zeyada0@main/assets/thumb-hypermarket.svg" alt="Hyper Market" width="32%"></a> <a href="https://zeyada0.github.io/portfolio/#sallah"><img src="https://cdn.jsdelivr.net/gh/Zeyada0/Zeyada0@main/assets/thumb-sallah.svg" alt="Salla Call Center" width="32%"></a> <a href="https://zeyada0.github.io/portfolio/#service"><img src="https://cdn.jsdelivr.net/gh/Zeyada0/Zeyada0@main/assets/thumb-service.svg" alt="Service Insight Suite" width="32%"></a> <a href="https://zeyada0.github.io/portfolio/#adidas"><img src="https://cdn.jsdelivr.net/gh/Zeyada0/Zeyada0@main/assets/thumb-adidas.svg" alt="Adidas US Sales" width="32%"></a> <a href="https://zeyada0.github.io/portfolio/#baladna"><img src="https://cdn.jsdelivr.net/gh/Zeyada0/Zeyada0@main/assets/thumb-baladna.svg" alt="Baladna Supply Chain" width="32%"></a> </p>
+<p align="center"><a href="https://zeyada0.github.io/portfolio/#dream2000"><img src="https://cdn.jsdelivr.net/gh/Zeyada0/Zeyada0@main/assets/thumb-dream2000.svg" alt="Dream 2000" width="32%"></a> <a href="https://zeyada0.github.io/portfolio/#venus"><img src="https://cdn.jsdelivr.net/gh/Zeyada0/Zeyada0@main/assets/thumb-venus.svg" alt="Venus Electric" width="32%"></a> <a href="https://zeyada0.github.io/portfolio/#hypermarket"><img src="https://cdn.jsdelivr.net/gh/Zeyada0/Zeyada0@main/assets/thumb-hypermarket.svg" alt="Hyper Market" width="32%"></a> <a href="https://zeyada0.github.io/portfolio/#sallah"><img src="https://cdn.jsdelivr.net/gh/Zeyada0/Zeyada0@main/assets/thumb-sallah.svg" alt="Salla Call Center" width="32%"></a> <a href="https://zeyada0.github.io/portfolio/#service"><img src="https://cdn.jsdelivr.net/gh/Zeyada0/Zeyada0@main/assets/thumb-service.svg" alt="Service Insight Suite" width="32%"></a> <a href="https://zeyada0.github.io/portfolio/#adidas"><img src="https://cdn.jsdelivr.net/gh/Zeyada0/Zeyada0@main/assets/thumb-adidas.svg" alt="Adidas US Sales" width="32%"></a> <a href="https://zeyada0.github.io/portfolio/#baladna"><img src="https://cdn.jsdelivr.net/gh/Zeyada0/Zeyada0@main/assets/thumb-baladna.svg" alt="Baladna Supply Chain" width="32%"></a> </p>
 
 <p align="center"><a href="#user-content-featured"><strong>Full case studies are in Featured Projects below &darr;</strong></a></p>
 
@@ -75,6 +75,7 @@
 <table align="center">
   <tr><th>Project</th><th>What it shows</th><th>Tools</th></tr>
   <!-- FEATURED-PROJECTS:START -->
+  <tr><td><a href="https://github.com/Zeyada0/dream-2000-dashboard"><strong>Dream 2000 Sales and Operations Dashboard</strong></a></td><td>Sales, profit, customers, orders and returns across 5 report pages</td><td>Power BI, DAX, HTML/CSS</td></tr>
   <tr><td><a href="https://github.com/Zeyada0/sallah-call-center-dashboard"><strong>Salla Call Center Dashboard</strong></a></td><td>Call-center performance, agent analysis and volume forecasting</td><td>Power BI, DAX</td></tr>
   <tr><td><a href="https://github.com/Zeyada0/hyper-market-sales-dashboard"><strong>Hyper Market Sales Dashboard</strong></a></td><td>Sales, profit, returns, customers and stores across 5 report pages</td><td>Power BI, Power Query</td></tr>
   <tr><td><a href="https://github.com/Zeyada0/service-insight-suite"><strong>Service Insight Suite</strong></a></td><td>Revenue, hours, clients, departments and efficiency</td><td>Power BI, DAX</td></tr>
@@ -151,3 +152,4 @@
 </p>
 
 <img src="https://cdn.jsdelivr.net/gh/Zeyada0/Zeyada0@main/assets/footer.svg" alt="Thanks for visiting" width="100%">
+
