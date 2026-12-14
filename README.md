@@ -81,6 +81,8 @@
   <tr><td><a href="https://github.com/Zeyada0/baladna-supply-chain-dashboard"><strong>Baladna Supply Chain Dashboard</strong></a></td><td>Weekly production vs distribution across regions and categories</td><td>Power BI, Power Query</td></tr>
   <tr><td><a href="https://github.com/Zeyada0/adidas-sales-dashboard"><strong>Adidas Sales Dashboard</strong></a></td><td>Sales overview and product analysis</td><td>Power BI, DAX</td></tr>
   <tr><td><a href="https://github.com/Zeyada0/venus-electric-sales-dashboard"><strong>Venus Electric Sales Dashboard</strong></a></td><td>Sales, profit, inventory and cash flow across 5 report pages</td><td>Power BI, HTML/CSS</td></tr>
+  <tr><td><a href="https://github.com/Zeyada0/dream-2000-dashboard"><strong>Dream 2000 Sales Dashboard</strong></a></td><td>Sales, profit, customers, delivery and returns across 5 report pages</td><td>Power BI, DAX, HTML, CSS</td></tr>
+  <tr><td><a href="https://github.com/Zeyada0/we-subscriptions-dashboard"><strong>WE Subscriptions Dashboard</strong></a></td><td>Subscriptions, consumption, revenue and store sales across 6 report pages</td><td>Power BI, HTML, CSS</td></tr>
   <!-- FEATURED-PROJECTS:END -->
 </table>
 
