@@ -65,6 +65,16 @@ PROJECTS = {
         "Sales, profit, inventory and cash flow across 5 report pages",
         "Power BI, HTML/CSS",
     ),
+    "dream-2000-dashboard": (
+        "Dream 2000 Sales Dashboard",
+        "Sales, profit, customers, delivery and returns across 5 report pages",
+        "Power BI, DAX, HTML, CSS",
+    ),
+    "we-subscriptions-dashboard": (
+        "WE Subscriptions Dashboard",
+        "Subscriptions, consumption, revenue and store sales across 6 report pages",
+        "Power BI, HTML, CSS",
+    ),
 }
 
 TOOL_NAMES = {
